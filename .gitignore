@@ -1,3 +1,15 @@
 introduccion/dataset/cc.es.300.vec
 *vec
 deep_learning/dataset/
+transformers/dataset
+
+# Transformers / modelos
+results*/
+checkpoint-*/
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+
+# Jupyter
+.ipynb_checkpoints/
